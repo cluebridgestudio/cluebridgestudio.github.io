@@ -179,6 +179,53 @@
         grid-template-columns: 1fr;
       }
     }
+
+    .screenshot-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+    }
+
+    .screenshot-card {
+      margin: 0;
+      padding: 16px;
+      background: #F4F8FC;
+      border: 1px solid #DCE7F0;
+      border-radius: 16px;
+    }
+
+    .screenshot-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    .screenshot-card figcaption {
+      margin-top: 16px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .screenshot-card figcaption strong {
+      display: block;
+      color: #17365D;
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+
+    @media (max-width: 600px) {
+      .screenshot-gallery {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .screenshot-card {
+        padding: 12px;
+      }
+    }
+    
   </style>
 
 
@@ -268,6 +315,122 @@
       <p class="note">
         Available for iPhone and iPad.
         Learning content is currently in English.
+      </p>
+    </section>
+
+      <section>
+      <h2>See Everyday Choices in Action</h2>
+
+      <p>
+        Explore genuine screenshots from Everyday Choices
+        and discover how children can select learning topics,
+        read illustrated stories, listen to read-aloud content
+        and practice everyday situations.
+      </p>
+
+      <div class="screenshot-gallery">
+
+        <figure class="screenshot-card">
+          <a href="everyday-choices-learning-categories.webp">
+            <img
+              src="everyday-choices-learning-categories.webp"
+              alt="Everyday Choices home screen displaying seven colorful life skills learning categories."
+              width="1536"
+              height="2048"
+              loading="lazy"
+              decoding="async">
+          </a>
+
+          <figcaption>
+            <strong>Seven Learning Categories</strong>
+            Children can choose from daily routines,
+            community skills, school routines, emotional
+            awareness, hygiene, mealtimes and appointments.
+          </figcaption>
+        </figure>
+
+        <figure class="screenshot-card">
+          <a href="everyday-choices-daily-routines-topics.webp">
+            <img
+              src="everyday-choices-daily-routines-topics.webp"
+              alt="Daily Routines screen showing ten selectable learning topics, including getting dressed, starting tasks and bedtime."
+              width="1536"
+              height="2048"
+              loading="lazy"
+              decoding="async">
+          </a>
+
+          <figcaption>
+            <strong>Everyday Life Skills</strong>
+            Explore 56 learning topics organized into
+            seven categories, with activities related
+            to familiar everyday experiences.
+          </figcaption>
+        </figure>
+
+        <figure class="screenshot-card">
+          <a href="everyday-choices-school-routine-illustrated-story.webp">
+            <img
+              src="everyday-choices-school-routine-illustrated-story.webp"
+              alt="Illustrated school story showing Abraham feeling stuck while working on a classroom worksheet."
+              width="1536"
+              height="2048"
+              loading="lazy"
+              decoding="async">
+          </a>
+
+          <figcaption>
+            <strong>Illustrated Learning Stories</strong>
+            Familiar characters and visual examples
+            introduce everyday situations in clear,
+            accessible language.
+          </figcaption>
+        </figure>
+
+        <figure class="screenshot-card">
+          <a href="everyday-choices-read-aloud-practice.webp">
+            <img
+              src="everyday-choices-read-aloud-practice.webp"
+              alt="Mealtime practice question about unfamiliar food with the word nervous highlighted during read-aloud playback."
+              width="1536"
+              height="2048"
+              loading="lazy"
+              decoding="async">
+          </a>
+
+          <figcaption>
+            <strong>Read-Aloud and Word Highlighting</strong>
+            Children can listen to supported learning
+            content while following highlighted words
+            on the screen.
+          </figcaption>
+        </figure>
+
+        <figure class="screenshot-card">
+          <a href="everyday-choices-practice-feedback.webp">
+            <img
+              src="everyday-choices-practice-feedback.webp"
+              alt="Hearing test practice activity displaying three response choices and supportive feedback encouraging another attempt."
+              width="1536"
+              height="2048"
+              loading="lazy"
+              decoding="async">
+          </a>
+
+          <figcaption>
+            <strong>Interactive Practice and Supportive Feedback</strong>
+            Children explore different responses to
+            everyday situations and receive guidance
+            as they practice at their own pace.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="note">
+        Screenshots show the actual Everyday Choices
+        iPad interface. Select any image to view it
+        at full size.
       </p>
     </section>
 
