@@ -223,6 +223,45 @@
         grid-template-columns: 1fr;
       }
     }
+
+        .illustration-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .illustration-card {
+      margin: 0;
+      background: #E6F5EC;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .illustration-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .illustration-card figcaption {
+      padding: 18px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .illustration-card figcaption strong {
+      display: block;
+      color: #17365D;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .illustration-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 
@@ -281,8 +320,63 @@
     </section>
 
     <section>
-      <h2>Why Can School Routines Be Difficult?</h2>
+      <h2>Illustrated Stories About School and Classroom Skills</h2>
 
+      <p>
+        Everyday Choices uses illustrated stories
+        to help children explore classroom routines,
+        challenging schoolwork, communication
+        and everyday interactions with teachers
+        and classmates.
+      </p>
+
+      <div class="illustration-gallery">
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-school-when-work-feels-hard.webp"
+            alt="Abraham rests his cheek on his hand while looking frustrated and holding a pencil over a classroom worksheet."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>When Work Feels Hard</strong>
+            Abraham experiences difficulty with
+            a school assignment and explores
+            ways to communicate his needs,
+            ask for help and receive support.
+          </figcaption>
+        </figure>
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-school-waiting-to-talk.webp"
+            alt="Abraham raises his hand while his teacher presents a lesson about Earth and the Sun in front of his classmates."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>Waiting to Talk</strong>
+            Abraham explores ways to communicate
+            that he wants to speak and participate
+            in a classroom discussion.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="note">
+        Original illustrations from Everyday Choices:
+        Life Skills, developed by ClueBridge Studio.
+      </p>
+    </section>
+
+    <section>
+      <h2>Why Can School Routines Be Difficult?</h2>
       <p>
         Classrooms can involve competing sounds,
         multiple instructions, unfamiliar expectations
