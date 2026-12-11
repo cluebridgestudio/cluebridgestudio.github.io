@@ -230,6 +230,44 @@
         grid-template-columns: 1fr;
       }
     }
+        .illustration-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .illustration-card {
+      margin: 0;
+      background: #E5F0FA;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .illustration-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .illustration-card figcaption {
+      padding: 18px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .illustration-card figcaption strong {
+      display: block;
+      color: #17365D;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .illustration-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 
@@ -281,6 +319,60 @@
         <span class="feature">10 learning topics</span>
         <span class="feature">Supportive learning</span>
       </div>
+    </section>
+
+      <section>
+      <h2>Illustrated Stories About Daily Routines</h2>
+
+      <p>
+        Everyday Choices uses illustrated stories
+        to introduce familiar situations, explore
+        feelings and help children communicate
+        their everyday needs.
+      </p>
+
+      <div class="illustration-gallery">
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-daily-routines-morning-routine.webp"
+            alt="Abraham looks at a visual morning routine checklist while his mother points to breakfast as the next activity."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>Getting Ready in the Morning</strong>
+            Abraham and his mom use a visual
+            routine checklist to understand
+            what comes next in the morning.
+          </figcaption>
+        </figure>
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-daily-routines-getting-dressed.webp"
+            alt="Abraham touches the uncomfortable collar of his red shirt while his mother offers a blue shirt as an alternative."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>Getting Dressed</strong>
+            Abraham experiences uncomfortable
+            clothing and receives support
+            in finding a more comfortable option.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="note">
+        Original illustrations from Everyday Choices:
+        Life Skills, developed by ClueBridge Studio.
+      </p>
     </section>
 
     <section>
