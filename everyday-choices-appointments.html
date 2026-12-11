@@ -223,6 +223,46 @@
         grid-template-columns: 1fr;
       }
     }
+
+    .illustration-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 24px;
+    }
+
+    .illustration-card {
+      margin: 0;
+      background: #FDE8EB;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .illustration-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .illustration-card figcaption {
+      padding: 18px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .illustration-card figcaption strong {
+      display: block;
+      color: #17365D;
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    @media (max-width: 600px) {
+      .illustration-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
+    
   </style>
 </head>
 
@@ -278,6 +318,63 @@
         <span class="feature">8 learning topics</span>
         <span class="feature">Supportive learning</span>
       </div>
+    </section>
+
+      <section>
+      <h2>Illustrated Stories About Everyday Appointments</h2>
+
+      <p>
+        Everyday Choices uses illustrated stories
+        to help children become familiar with
+        appointments, explore unfamiliar sensory
+        experiences, communicate discomfort
+        and ask for appropriate support.
+      </p>
+
+      <div class="illustration-gallery">
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-appointments-going-to-the-dentist.webp"
+            alt="Illustration of Abraham during a dental appointment, introducing children to a familiar dental care experience."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>Going to the Dentist</strong>
+            Abraham explores a dental appointment,
+            becoming familiar with the experience
+            and learning about communicating
+            discomfort and asking for support.
+          </figcaption>
+        </figure>
+
+        <figure class="illustration-card">
+          <img
+            src="everyday-choices-appointments-getting-a-haircut.webp"
+            alt="Illustration of Abraham during a haircut, introducing an everyday personal care appointment."
+            width="1024"
+            height="683"
+            loading="lazy"
+            decoding="async">
+
+          <figcaption>
+            <strong>Getting a Haircut</strong>
+            Abraham explores the sensory experiences
+            associated with getting a haircut
+            and ways to communicate when he
+            needs a break or additional support.
+          </figcaption>
+        </figure>
+
+      </div>
+
+      <p class="note">
+        Original illustrations from Everyday Choices:
+        Life Skills, developed by ClueBridge Studio.
+      </p>
     </section>
 
     <section>
